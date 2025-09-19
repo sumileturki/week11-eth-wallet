@@ -20,6 +20,7 @@ function App() {
         <WalletConnector />
         <EthSend />
         <Account />
+        <Test/>
       </QueryClientProvider>
     </WagmiProvider>
   );
@@ -76,4 +77,10 @@ function Account() {
       <button onClick={() => disconnect()}>Disconnect</button>
     </div>
   );
+}
+
+function Test(){
+  return<div>
+    Hello
+  </div>
 }
